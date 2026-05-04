@@ -1,0 +1,24 @@
+# 1. Инициализация репозитория
+git init
+
+# 2. Создание файла .gitignore
+echo "movies.json
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+venv/
+env/" > .gitignore
+
+# 3. Добавление файлов в индекс
+git add .
+
+# 4. Первый коммит
+git commit -m "feat: create Movie Library GUI app with JSON support & validation"
+
+# 5. Создание основной ветки (опционально, для GitHub/GitLab)
+git branch -M main
+
+# 6. (Опционально) Добавление удалённого репозитория и пуш
+# git remote add origin <URL_ВАШЕГО_РЕПОЗИТОРИЯ>
+# git push -u origin main
